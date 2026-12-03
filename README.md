@@ -221,3 +221,5 @@ The LCD theme library comes from Thermalright's free TRCC software and remains T
 ---
 
 © 2026 Przemysław Maciejkiewicz - Bass Addict
+
+Kontakt / Contact: maciejkiewicz.ft@gmail.com
