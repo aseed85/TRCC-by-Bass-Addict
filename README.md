@@ -1,6 +1,6 @@
 # TRCC by Bass Addict 2.0.2
 
-🇵🇱 [Polski](#polski) · 🇬🇧 [English](#english)
+**[Polski](https://github.com/aseed85/TRCC-by-Bass-Addict#polski) · [English](https://github.com/aseed85/TRCC-by-Bass-Addict#english)**
 
 ---
 
