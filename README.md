@@ -1,5 +1,7 @@
 # TRCC by Bass Addict 2.0.2
 
+## ⬇️ [Pobierz / Download – TRCC by Bass Addict 2.0.2 (Windows, 993 MB)](https://github.com/aseed85/TRCC-by-Bass-Addict/releases/download/v2.0.2/TRCC.by.Bass.Addict.-.Instalator.2.0.2.exe)
+
 **[Polski](https://github.com/aseed85/TRCC-by-Bass-Addict#polski) · [English](https://github.com/aseed85/TRCC-by-Bass-Addict#english)**
 
 ---
@@ -9,7 +11,7 @@
 TRCC by Bass Addict obsługuje wyświetlacz LCD w obudowie lub chłodzeniu, na przykład Thermalright Grand Vision 360. Na ekranie mogą być motywy, czujniki, wideo oraz wizualizacje muzyki AVS i MilkDrop. Program synchronizuje też podświetlenie RGB całego komputera z obrazem i muzyką.
 
 ### Pobieranie i instalacja
-1. Pobierz **`TRCC by Bass Addict - Instalator 2.0.2.exe`** z sekcji *Assets* poniżej.
+1. Pobierz instalator: **[TRCC by Bass Addict - Instalator 2.0.2.exe](https://github.com/aseed85/TRCC-by-Bass-Addict/releases/download/v2.0.2/TRCC.by.Bass.Addict.-.Instalator.2.0.2.exe)** (993 MB). Jest też w sekcji *Assets* wydania.
 2. Uruchom instalator. Windows zapyta **raz** o uprawnienia administratora (UAC), bo w tym kroku instaluje sterownik PawnIO i rejestruje zadania czujników oraz RGB.
 3. Potem program działa bez pytań UAC, także przy starcie systemu.
 
@@ -117,7 +119,7 @@ Biblioteka motywów LCD pochodzi z darmowego programu TRCC firmy Thermalright i 
 TRCC by Bass Addict drives the LCD screen in your case or cooler, for example the Thermalright Grand Vision 360. The screen can show themes, sensors, video, and AVS and MilkDrop music visualizations. The app also syncs the whole PC's RGB lighting with the picture and the music.
 
 ### Download and install
-1. Download **`TRCC by Bass Addict - Instalator 2.0.2.exe`** from *Assets* below.
+1. Download the installer: **[TRCC by Bass Addict - Instalator 2.0.2.exe](https://github.com/aseed85/TRCC-by-Bass-Addict/releases/download/v2.0.2/TRCC.by.Bass.Addict.-.Instalator.2.0.2.exe)** (993 MB). It is also under the release's *Assets*.
 2. Run it. Windows asks for administrator rights (UAC) **once**, because this step installs the PawnIO driver and registers the sensor and RGB tasks.
 3. After that the app runs without UAC prompts, including at system startup.
 
