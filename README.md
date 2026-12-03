@@ -14,7 +14,7 @@
 >
 > Jeśli korzystasz z TRCC by Bass Addict, wejdź na moją stronę, Spotify, YouTube albo TikToka, zaobserwuj i napisz komentarz. Zrób dla mnie aż tyle, bo dla mnie to wiele, a przy okazji posłuchaj 🙂
 >
-> 🌐 [bassaddictedm.pro](https://www.bassaddictedm.pro) · 🎧 [Spotify](https://open.spotify.com/album/7jVeqLYmjZNwMefk0q8xAo) · ▶️ [YouTube](https://www.youtube.com/@bassaddictedm) · 🎶 TikTok
+> 🌐 [bassaddictedm.pro](https://www.bassaddictedm.pro) · 🎧 [Spotify](https://open.spotify.com/artist/47OTn3pe3aWEI2wffyBtJQ) · ▶️ [YouTube](https://www.youtube.com/@bassaddictedm) · 🎶 [TikTok](https://www.tiktok.com/@bassaddictedm)
 TRCC by Bass Addict obsługuje wyświetlacz LCD w obudowie lub chłodzeniu, na przykład Thermalright Grand Vision 360. Na ekranie mogą być motywy, czujniki, wideo oraz wizualizacje muzyki AVS i MilkDrop. Program synchronizuje też podświetlenie RGB całego komputera z obrazem i muzyką.
 
 ### Pobieranie i instalacja
@@ -129,7 +129,7 @@ Biblioteka motywów LCD pochodzi z darmowego programu TRCC firmy Thermalright i 
 >
 > If you use TRCC by Bass Addict, visit my website, Spotify, YouTube or TikTok, follow me and leave a comment. Do just that much for me, because it means a lot to me, and give it a listen while you're there 🙂
 >
-> 🌐 [bassaddictedm.pro](https://www.bassaddictedm.pro) · 🎧 [Spotify](https://open.spotify.com/album/7jVeqLYmjZNwMefk0q8xAo) · ▶️ [YouTube](https://www.youtube.com/@bassaddictedm) · 🎶 TikTok
+> 🌐 [bassaddictedm.pro](https://www.bassaddictedm.pro) · 🎧 [Spotify](https://open.spotify.com/artist/47OTn3pe3aWEI2wffyBtJQ) · ▶️ [YouTube](https://www.youtube.com/@bassaddictedm) · 🎶 [TikTok](https://www.tiktok.com/@bassaddictedm)
 TRCC by Bass Addict drives the LCD screen in your case or cooler, for example the Thermalright Grand Vision 360. The screen can show themes, sensors, video, and AVS and MilkDrop music visualizations. The app also syncs the whole PC's RGB lighting with the picture and the music.
 
 ### Download and install
