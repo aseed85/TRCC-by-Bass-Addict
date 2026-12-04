@@ -1,6 +1,6 @@
-# TRCC by Bass Addict 2.0.2
+# TRCC by Bass Addict 2.0.3
 
-## ⬇️ [Pobierz / Download – TRCC by Bass Addict 2.0.2 (Windows, 993 MB)](https://github.com/aseed85/TRCC-by-Bass-Addict/releases/download/v2.0.2/TRCC.by.Bass.Addict.-.Instalator.2.0.2.exe)
+## ⬇️ [Pobierz / Download – TRCC by Bass Addict 2.0.3 (Windows, 993 MB)](https://github.com/aseed85/TRCC-by-Bass-Addict/releases/download/v2.0.3/TRCC.by.Bass.Addict.-.Instalator.2.0.3.exe)
 
 **[Polski](https://github.com/aseed85/TRCC-by-Bass-Addict#polski) · [English](https://github.com/aseed85/TRCC-by-Bass-Addict#english)**
 
@@ -18,7 +18,7 @@
 TRCC by Bass Addict obsługuje wyświetlacz LCD w obudowie lub chłodzeniu, na przykład Thermalright Grand Vision 360. Na ekranie mogą być motywy, czujniki, wideo oraz wizualizacje muzyki AVS i MilkDrop. Program synchronizuje też podświetlenie RGB całego komputera z obrazem i muzyką.
 
 ### Pobieranie i instalacja
-1. Pobierz instalator: **[TRCC by Bass Addict - Instalator 2.0.2.exe](https://github.com/aseed85/TRCC-by-Bass-Addict/releases/download/v2.0.2/TRCC.by.Bass.Addict.-.Instalator.2.0.2.exe)** (993 MB). Jest też w sekcji *Assets* wydania.
+1. Pobierz instalator: **[TRCC by Bass Addict - Instalator 2.0.3.exe](https://github.com/aseed85/TRCC-by-Bass-Addict/releases/download/v2.0.3/TRCC.by.Bass.Addict.-.Instalator.2.0.3.exe)** (993 MB). Jest też w sekcji *Assets* wydania.
 2. Uruchom instalator. Windows zapyta **raz** o uprawnienia administratora (UAC), bo w tym kroku instaluje sterownik PawnIO i rejestruje zadania czujników oraz RGB.
 3. Potem program działa bez pytań UAC, także przy starcie systemu.
 
@@ -90,6 +90,15 @@ Po instalacji wszystko zajmuje około 1,1 GB.
 - Interfejs w 6 językach: PL, EN, DE, ES, RU, ZH.
 - Autostart z systemem i ikona w zasobniku.
 
+### Co nowego w 2.0.3
+- **Inne ekrany Thermalright (eksperymentalnie).** Program sam rozpoznaje model ekranu z odpowiedzi urządzenia (tak jak oryginalny TRCC 2.1.8.2) i wysyła obraz w jego natywnej rozdzielczości: m.in. 1600×720 (Trofeo Vision), 1280×480, 1920×462 / 1920×440, 960×540, 960×320, 854×480, 800×480, 640×480, 640×172, 320×320 i 320×240. Dotyczy ekranów podłączonych przez mostek USB `87AD:70DB` (USBDISPLAY).
+- 🙂 W wersji 2.0.2 zapomniałem o innych ekranach Thermalright — nadrabiam!
+- **Pełne proporcje na każdym ekranie.** Studio, edytor i cały tor obrazu pracują w natywnej rozdzielczości wykrytego ekranu, a nie w kwadracie 480×480. Ekrany szerokie (np. 1920×462, 1600×720, 1280×480) i pionowe dostają obraz na całą szerokość, bez pasów.
+- Tapeta, tło, wideo, maska, karty danych, MilkDrop i AVS są rysowane w natywnych współrzędnych ekranu. Nic nie jest sztucznie rozciągane: obraz o innych proporcjach jest przycinany (wypełnienie) albo dostaje pasy (dopasowanie).
+- Po wykryciu innego ekranu biblioteka motywów sama przełącza się na pasujący folder (`Theme1600720`, `Theme1920462`, `Theme1280480` itd.), z motywami w ich natywnych współrzędnych. Dla 1600×720 wybierany jest też wariant `u` lub `l` zależnie od trybu ekranu, tak jak w oryginale.
+- Status połączenia pokazuje nazwę wykrytego ekranu z dopiskiem „nietestowany”.
+- **Uwaga:** autor ma tylko Grand Vision 360 — pozostałe ekrany (także pełne proporcje na nich) są obsługiwane na podstawie analizy oryginalnego programu i **nie były testowane na sprzęcie**. Prosimy o zgłoszenia (zdjęcie ekranu + plik logu). Grand Vision 360 działa dokładnie jak w 2.0.2.
+
 ### Co nowego w 2.0.2
 - **RGB:**
   - lepsze wykrywanie sprzętu innych użytkowników: Fury DDR4 na płytach AMD, dwa identyczne urządzenia, bardzo duże strefy LED;
@@ -133,7 +142,7 @@ Biblioteka motywów LCD pochodzi z darmowego programu TRCC firmy Thermalright i 
 TRCC by Bass Addict drives the LCD screen in your case or cooler, for example the Thermalright Grand Vision 360. The screen can show themes, sensors, video, and AVS and MilkDrop music visualizations. The app also syncs the whole PC's RGB lighting with the picture and the music.
 
 ### Download and install
-1. Download the installer: **[TRCC by Bass Addict - Instalator 2.0.2.exe](https://github.com/aseed85/TRCC-by-Bass-Addict/releases/download/v2.0.2/TRCC.by.Bass.Addict.-.Instalator.2.0.2.exe)** (993 MB). It is also under the release's *Assets*.
+1. Download the installer: **[TRCC by Bass Addict - Instalator 2.0.3.exe](https://github.com/aseed85/TRCC-by-Bass-Addict/releases/download/v2.0.3/TRCC.by.Bass.Addict.-.Instalator.2.0.3.exe)** (993 MB). It is also under the release's *Assets*.
 2. Run it. Windows asks for administrator rights (UAC) **once**, because this step installs the PawnIO driver and registers the sensor and RGB tasks.
 3. After that the app runs without UAC prompts, including at system startup.
 
@@ -204,6 +213,15 @@ About 1.1 GB once installed.
 - You type your own name when you save a new preset.
 - Interface in 6 languages: PL, EN, DE, ES, RU, ZH.
 - Starts with Windows, with a tray icon.
+
+### What's new in 2.0.3
+- **Other Thermalright screens (experimental).** The app identifies the screen model from the device's handshake reply (as the original TRCC 2.1.8.2 does) and sends pictures at its native resolution, including 1600×720 (Trofeo Vision), 1280×480, 1920×462 / 1920×440, 960×540, 960×320, 854×480, 800×480, 640×480, 640×172, 320×320 and 320×240. This covers screens connected through the `87AD:70DB` (USBDISPLAY) USB bridge.
+- 🙂 In 2.0.2 I forgot about the other Thermalright screens — catching up now!
+- **Full proportions on every screen.** The Studio, the editor and the whole picture pipeline work at the detected screen's native resolution instead of a 480×480 square. Wide screens (e.g. 1920×462, 1600×720, 1280×480) and portrait screens get a full-width picture with no bars.
+- Wallpaper, background, video, mask, data cards, MilkDrop and AVS are drawn in the screen's native coordinates. Nothing is artificially stretched: a picture with other proportions is cropped (fill) or letterboxed (fit).
+- When another screen is detected, the theme library switches to the matching folder (`Theme1600720`, `Theme1920462`, `Theme1280480` and so on), with themes in their native coordinates. For 1600×720 the `u` or `l` variant is chosen from the screen mode, as in the original.
+- The connection status shows the detected screen name marked "untested".
+- **Note:** the author only owns a Grand Vision 360 — the other screens (including full proportions on them) are supported from analysis of the original software and **have not been tested on hardware**. Reports (photo of the screen + log file) are welcome. The Grand Vision 360 behaves exactly as in 2.0.2.
 
 ### What's new in 2.0.2
 - **RGB:**
