@@ -1,6 +1,6 @@
-# TRCC by Bass Addict 2.0.3
+# TRCC by Bass Addict 2.0.4
 
-## ⬇️ [Pobierz / Download – TRCC by Bass Addict 2.0.3 (Windows, 993 MB)](https://github.com/aseed85/TRCC-by-Bass-Addict/releases/download/v2.0.3/TRCC.by.Bass.Addict.-.Instalator.2.0.3.exe)
+## ⬇️ [Pobierz / Download – TRCC by Bass Addict 2.0.4 (Windows, 993 MB)](https://github.com/aseed85/TRCC-by-Bass-Addict/releases/download/v2.0.4/TRCC.by.Bass.Addict.-.Instalator.2.0.4.exe)
 
 **[Polski](https://github.com/aseed85/TRCC-by-Bass-Addict#polski) · [English](https://github.com/aseed85/TRCC-by-Bass-Addict#english)**
 
@@ -18,7 +18,7 @@
 TRCC by Bass Addict obsługuje wyświetlacz LCD w obudowie lub chłodzeniu, na przykład Thermalright Grand Vision 360. Na ekranie mogą być motywy, czujniki, wideo oraz wizualizacje muzyki AVS i MilkDrop. Program synchronizuje też podświetlenie RGB całego komputera z obrazem i muzyką.
 
 ### Pobieranie i instalacja
-1. Pobierz instalator: **[TRCC by Bass Addict - Instalator 2.0.3.exe](https://github.com/aseed85/TRCC-by-Bass-Addict/releases/download/v2.0.3/TRCC.by.Bass.Addict.-.Instalator.2.0.3.exe)** (993 MB). Jest też w sekcji *Assets* wydania.
+1. Pobierz instalator: **[TRCC by Bass Addict - Instalator 2.0.4.exe](https://github.com/aseed85/TRCC-by-Bass-Addict/releases/download/v2.0.4/TRCC.by.Bass.Addict.-.Instalator.2.0.4.exe)** (993 MB). Jest też w sekcji *Assets* wydania.
 2. Uruchom instalator. Windows zapyta **raz** o uprawnienia administratora (UAC), bo w tym kroku instaluje sterownik PawnIO i rejestruje zadania czujników oraz RGB.
 3. Potem program działa bez pytań UAC, także przy starcie systemu.
 
@@ -90,6 +90,10 @@ Po instalacji wszystko zajmuje około 1,1 GB.
 - Interfejs w 6 językach: PL, EN, DE, ES, RU, ZH.
 - Autostart z systemem i ikona w zasobniku.
 
+### Co nowego w 2.0.4
+- **Więcej ekranów Thermalright (eksperymentalnie).** Program wykrywa teraz wszystkie mostki USB z oryginalnego TRCC, nie tylko `87AD:70DB`: także `0416:5302` (WinUSB i HID), `0416:5406`, `0416:5408` i `0416:5409`, każdy z własnym protokołem. Obejmuje to m.in. **Core Matrix VISION / Core Vision**, Hyper Vision, Elite Vision, Frozen Warframe (Pro/Ultra/SE), Mjolnir Vision i Stream Vision.
+- **Uwaga:** na sprzęcie sprawdzony jest tylko Grand Vision 360. Jeśli masz inny ekran — prosimy o zgłoszenie (zdjęcie ekranu + plik logu + VID:PID z Menedżera urządzeń).
+
 ### Co nowego w 2.0.3
 - **Inne ekrany Thermalright (eksperymentalnie).** Program sam rozpoznaje model ekranu z odpowiedzi urządzenia (tak jak oryginalny TRCC 2.1.8.2) i wysyła obraz w jego natywnej rozdzielczości: m.in. 1600×720 (Trofeo Vision), 1280×480, 1920×462 / 1920×440, 960×540, 960×320, 854×480, 800×480, 640×480, 640×172, 320×320 i 320×240. Dotyczy ekranów podłączonych przez mostek USB `87AD:70DB` (USBDISPLAY).
 - 🙂 W wersji 2.0.2 zapomniałem o innych ekranach Thermalright — nadrabiam!
@@ -142,7 +146,7 @@ Biblioteka motywów LCD pochodzi z darmowego programu TRCC firmy Thermalright i 
 TRCC by Bass Addict drives the LCD screen in your case or cooler, for example the Thermalright Grand Vision 360. The screen can show themes, sensors, video, and AVS and MilkDrop music visualizations. The app also syncs the whole PC's RGB lighting with the picture and the music.
 
 ### Download and install
-1. Download the installer: **[TRCC by Bass Addict - Instalator 2.0.3.exe](https://github.com/aseed85/TRCC-by-Bass-Addict/releases/download/v2.0.3/TRCC.by.Bass.Addict.-.Instalator.2.0.3.exe)** (993 MB). It is also under the release's *Assets*.
+1. Download the installer: **[TRCC by Bass Addict - Instalator 2.0.4.exe](https://github.com/aseed85/TRCC-by-Bass-Addict/releases/download/v2.0.4/TRCC.by.Bass.Addict.-.Instalator.2.0.4.exe)** (993 MB). It is also under the release's *Assets*.
 2. Run it. Windows asks for administrator rights (UAC) **once**, because this step installs the PawnIO driver and registers the sensor and RGB tasks.
 3. After that the app runs without UAC prompts, including at system startup.
 
@@ -213,6 +217,10 @@ About 1.1 GB once installed.
 - You type your own name when you save a new preset.
 - Interface in 6 languages: PL, EN, DE, ES, RU, ZH.
 - Starts with Windows, with a tray icon.
+
+### What's new in 2.0.4
+- **More Thermalright screens (experimental).** The app now detects every USB bridge the original TRCC supports, not only `87AD:70DB`: also `0416:5302` (WinUSB and HID), `0416:5406`, `0416:5408` and `0416:5409`, each with its own protocol. This covers e.g. **Core Matrix VISION / Core Vision**, Hyper Vision, Elite Vision, Frozen Warframe (Pro/Ultra/SE), Mjolnir Vision and Stream Vision.
+- **Note:** only the Grand Vision 360 is tested on hardware. If you own another screen, please report (photo of the screen + log file + VID:PID from Device Manager).
 
 ### What's new in 2.0.3
 - **Other Thermalright screens (experimental).** The app identifies the screen model from the device's handshake reply (as the original TRCC 2.1.8.2 does) and sends pictures at its native resolution, including 1600×720 (Trofeo Vision), 1280×480, 1920×462 / 1920×440, 960×540, 960×320, 854×480, 800×480, 640×480, 640×172, 320×320 and 320×240. This covers screens connected through the `87AD:70DB` (USBDISPLAY) USB bridge.
